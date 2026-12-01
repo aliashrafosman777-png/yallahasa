@@ -1,0 +1,31 @@
+/** Full Arabic countries — keep in sync with backend `ArabicCountries` and mobile `ARABIC_COUNTRIES`. */
+export const ARABIC_COUNTRIES = [
+  { code: 'EG', label: 'مصر', nameEn: 'Egypt' },
+  { code: 'SA', label: 'السعودية', nameEn: 'Saudi Arabia' },
+  { code: 'AE', label: 'الإمارات', nameEn: 'United Arab Emirates' },
+  { code: 'KW', label: 'الكويت', nameEn: 'Kuwait' },
+  { code: 'QA', label: 'قطر', nameEn: 'Qatar' },
+  { code: 'BH', label: 'البحرين', nameEn: 'Bahrain' },
+  { code: 'OM', label: 'عُمان', nameEn: 'Oman' },
+  { code: 'JO', label: 'الأردن', nameEn: 'Jordan' },
+  { code: 'LB', label: 'لبنان', nameEn: 'Lebanon' },
+  { code: 'SY', label: 'سوريا', nameEn: 'Syria' },
+  { code: 'IQ', label: 'العراق', nameEn: 'Iraq' },
+  { code: 'PS', label: 'فلسطين', nameEn: 'Palestine' },
+  { code: 'YE', label: 'اليمن', nameEn: 'Yemen' },
+  { code: 'TR', label: 'تركيا', nameEn: 'Turkey' },
+  { code: 'IR', label: 'إيران', nameEn: 'Iran' },
+  { code: 'IL', label: 'إسرائيل', nameEn: 'Israel' },
+  { code: 'CY', label: 'قبرص', nameEn: 'Cyprus' },
+  { code: 'LY', label: 'ليبيا', nameEn: 'Libya' },
+  { code: 'TN', label: 'تونس', nameEn: 'Tunisia' },
+  { code: 'DZ', label: 'الجزائر', nameEn: 'Algeria' },
+  { code: 'MA', label: 'المغرب', nameEn: 'Morocco' },
+  { code: 'SD', label: 'السودان', nameEn: 'Sudan' },
+  { code: 'MR', label: 'موريتانيا', nameEn: 'Mauritania' },
+  { code: 'SO', label: 'الصومال', nameEn: 'Somalia' },
+  { code: 'DJ', label: 'جيبوتي', nameEn: 'Djibouti' },
+  { code: 'KM', label: 'جزر القمر', nameEn: 'Comoros' },
+] as const;
+
+export type ArabicCountryCode = (typeof ARABIC_COUNTRIES)[number]['code'];

@@ -1,0 +1,11 @@
+.shiny-text {
+  display: inline-block;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.shiny-text.disabled {
+  -webkit-text-fill-color: currentColor;
+  color: inherit;
+  background: none;
+}

@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://attractive-clarity-production-4390.up.railway.app/api/:path*"
+    },
+    {
+      "source": "/notificationHub",
+      "destination": "https://attractive-clarity-production-4390.up.railway.app/notificationHub"
+    },
+    {
+      "source": "/notificationHub/:path*",
+      "destination": "https://attractive-clarity-production-4390.up.railway.app/notificationHub/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://attractive-clarity-production-4390.up.railway.app/uploads/:path*"
+    },
+    {
+      "source": "/health",
+      "destination": "https://attractive-clarity-production-4390.up.railway.app/health"
+    },
+    {
+      "source": "/((?!api/|notificationHub|uploads/|health).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
